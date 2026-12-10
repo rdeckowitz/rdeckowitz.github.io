@@ -1659,3 +1659,33 @@ input, select, textarea {
 		body.is-preload #footer {
 			opacity: 0;
 		}
+
+/* Larger horizontal navigation buttons on desktop */
+@media screen and (min-width: 481px) {
+
+    #header nav ul {
+        display: flex !important;
+        flex-wrap: nowrap;
+        width: 100%;
+    }
+
+    #header nav ul li {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    #header nav ul li a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 0 !important;
+        width: 100%;
+        height: auto !important;
+        min-height: 4rem;
+        line-height: 1.4;
+        padding: 1rem 0.65rem !important;
+        text-align: center;
+        white-space: normal;
+        letter-spacing: 0.08rem;
+    }
+}
